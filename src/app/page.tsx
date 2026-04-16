@@ -61,15 +61,15 @@ export default function LandingPage() {
       description="Competition-grade equipment engineered for the relentless."
       leftCarouselItems={[
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/training-cross-fit-gym_169016-3356.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/training-cross-fit-gym_169016-3356.jpg?_wi=1",
           imageAlt: "Powerlifter training",
         },
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/texture-close-up-metal_23-2148198951.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/texture-close-up-metal_23-2148198951.jpg?_wi=1",
           imageAlt: "Strength Training",
         },
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/woman-exercising-rowing-machine-gym_23-2147827875.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/woman-exercising-rowing-machine-gym_23-2147827875.jpg?_wi=1",
           imageAlt: "Cardio Training",
         },
         {
@@ -180,7 +180,7 @@ export default function LandingPage() {
           phoneTwo: {
             imageSrc: "http://img.b2bpic.net/free-photo/close-up-kettlebells-gym_23-2149255815.jpg",
           },
-          imageSrc: "http://img.b2bpic.net/free-photo/training-cross-fit-gym_169016-3356.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/training-cross-fit-gym_169016-3356.jpg?_wi=2",
           imageAlt: "power rack industrial gym",
         },
         {
@@ -192,7 +192,7 @@ export default function LandingPage() {
           phoneTwo: {
             imageSrc: "http://img.b2bpic.net/free-photo/young-woman-stretching-preparing-exercise-outdoors_23-2149676920.jpg",
           },
-          imageSrc: "http://img.b2bpic.net/free-photo/texture-close-up-metal_23-2148198951.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/texture-close-up-metal_23-2148198951.jpg?_wi=2",
           imageAlt: "power rack industrial gym",
         },
         {
@@ -204,7 +204,7 @@ export default function LandingPage() {
           phoneTwo: {
             imageSrc: "http://img.b2bpic.net/free-photo/sports-equipment-dumbbells-gym_169016-59099.jpg",
           },
-          imageSrc: "http://img.b2bpic.net/free-photo/woman-exercising-rowing-machine-gym_23-2147827875.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/woman-exercising-rowing-machine-gym_23-2147827875.jpg?_wi=2",
           imageAlt: "power rack industrial gym",
         },
       ]}
